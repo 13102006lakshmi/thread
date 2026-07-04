@@ -1,0 +1,17 @@
+import threading
+
+# Function to be executed by the thread
+def display():
+    for i in range(5):
+        print("Hello from Thread")
+
+# Create a thread
+t = threading.Thread(target=display)
+
+# Start the thread
+t.start()
+
+# Wait until the thread finishes
+t.join()
+
+print("Main Thread Finished")
